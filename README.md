@@ -48,7 +48,7 @@
 - **Quick-launch exam button** for instant practice
 - **Visual chapter cards** showing question counts and topics
 
-### 🎨 Modern Tech Stack
+### Modern Tech Stack
 - **Next.js 16** with App Router and React 19
 - **TypeScript** for type-safe development
 - **Tailwind CSS 4** with custom neon color theme
