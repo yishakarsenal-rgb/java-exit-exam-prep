@@ -175,7 +175,7 @@ This exam prep is aligned with:
 
 ---
 
-## 🛠️ Customization
+## Customization
 
 ### Adding Questions
 Edit `lib/exam-questions.ts` — append to `ALL_QUESTIONS` array following the `Question` interface.
