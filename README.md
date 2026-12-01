@@ -37,7 +37,7 @@
 - **Rich code examples** with syntax highlighting for every concept
 - **Color-coded chapters** for visual organization
 
-### 🧪 Mock Exam System
+### Mock Exam System
 - **100-question randomized exams** pulling from the full question bank
 - **Chapter-filtered practice** — focus on specific topics
 - **Instant feedback** with detailed explanations for every answer
