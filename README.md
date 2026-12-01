@@ -166,7 +166,7 @@ This system is designed around **active recall** and **spaced repetition** princ
 
 ---
 
-## 📚 Reference Materials
+## Reference Materials
 
 This exam prep is aligned with:
 - **Liang — *Introduction to Java Programming*, 9th Edition**
