@@ -154,7 +154,7 @@ The main page (`app/page.tsx`) uses a section-based router:
 
 ---
 
-## 🎓 Study Methodology
+## Study Methodology
 
 This system is designed around **active recall** and **spaced repetition** principles:
 
