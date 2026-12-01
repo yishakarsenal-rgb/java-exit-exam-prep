@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35696644/README.md)
 # Java Exit Exam Prep — Advanced Object-Oriented Programming
 
 > A comprehensive, interactive study system for mastering Advanced Object-Oriented Programming (AOOP) in Java. Built with Next.js 16, React 19, and TypeScript.
