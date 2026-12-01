@@ -230,7 +230,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **shadcn/ui** — Beautiful, accessible component library
 - **Lucide** — Clean, consistent icon set
