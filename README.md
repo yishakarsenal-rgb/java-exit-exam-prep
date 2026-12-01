@@ -121,7 +121,7 @@ java-exit-exam-prep/
 
 ---
 
-## 💡 Key Implementation Details
+## Key Implementation Details
 
 ### Question Bank Architecture
 The question system (`lib/exam-questions.ts`) uses a strongly-typed structure:
