@@ -240,5 +240,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ---
 
-> **Good luck on your exam!** 🎓  
+> **Good luck on your exam!**  
 > *Consistent practice with this system will build the confidence and knowledge you need to excel.*
