@@ -5,7 +5,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 **Java Exit Exam Prep** is a full-featured web application designed to help students prepare for university-level Java exit exams. The system covers 12 core chapters spanning the complete AOOP curriculum — from OOP fundamentals and exception handling to JDBC, JavaFX, networking, applets, and servlets.
 
