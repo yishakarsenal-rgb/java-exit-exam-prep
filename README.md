@@ -43,7 +43,7 @@
 - **Instant feedback** with detailed explanations for every answer
 - **Difficulty progression** — Easy → Medium → Hard
 
-### 📊 Progress Dashboard
+### Progress Dashboard
 - **Real-time statistics**: total questions, chapter completion, mock exam readiness
 - **Quick-launch exam button** for instant practice
 - **Visual chapter cards** showing question counts and topics
