@@ -90,7 +90,7 @@ Visit `http://localhost:3000` to see the app.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 java-exit-exam-prep/
