@@ -196,7 +196,7 @@ Modify `app/globals.css` for neon color palette:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please:
 
