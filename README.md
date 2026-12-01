@@ -30,7 +30,7 @@
 
 ---
 
-## ✨ Features
+##  Features
 
 ### 📚 Interactive Chapter Study
 - **Structured learning paths** with 9 detailed content chapters covering exception handling, I/O streams, JDBC, JavaFX, multithreading, applets, and servlets
